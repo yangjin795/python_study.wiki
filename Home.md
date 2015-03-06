@@ -1,0 +1,1 @@
+This projects is used to store test script during python study.
